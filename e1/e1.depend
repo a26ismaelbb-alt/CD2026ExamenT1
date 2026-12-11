@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1796834244 source:/home/vagrant/Desktop/repos/CD2026ExamenT1/e1/main.cpp
+	<iostream>
+	"Persona.h"
+	"Saudo.h"
+
+1796834244 /home/vagrant/Desktop/repos/CD2026ExamenT1/e1/Persona.h
+	<string>
+
+1796834244 /home/vagrant/Desktop/repos/CD2026ExamenT1/e1/Saudo.h
+	<string>
+
+1796834244 source:/home/vagrant/Desktop/repos/CD2026ExamenT1/e1/Persona.cpp
+	"Persona.h"
+	<iostream>
+
+1796834244 source:/home/vagrant/Desktop/repos/CD2026ExamenT1/e1/Saudo.cpp
+	"Saudo.h"
+	<iostream>
+
